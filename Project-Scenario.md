@@ -1,4 +1,3 @@
-Welcome to the CS690FinalProject wiki!
 A Day in the Life of Grace
 Morning
 Grace opens the small music school where students take piano, guitar, and voice lessons. A parent calls asking for a beginner piano slot after school, but Grace is not sure which teachers are available. “I can’t schedule a lesson unless I know the teacher is free,” she thinks.
