@@ -47,7 +47,7 @@ It's a simple program that provides centralized management of teachers' schedule
 
 [FR-7. A report on the student's level of education (elementary, intermediate, and advanced)](url)
 
-[FR-8.Student status change that allows instructors to evaluate students' progress using specific skill checklists (such as "basic chords" and "gammas")(url)
+[FR-8.Student status change that allows instructors to evaluate students' progress using specific skill checklists (such as "basic chords" and "gammas")](url)
 
 ## Evening Schedule Audit
 
