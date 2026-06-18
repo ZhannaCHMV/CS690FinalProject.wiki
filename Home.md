@@ -24,33 +24,40 @@ Before closing, Grace reviews the schedule for tomorrow. Some students need make
 It's a simple program that provides centralized management of teachers' schedules, room occupancy, payment records, and student levels. This will solve the following problems: eliminating double bookings, clearly recording payments before confirming classes, objectively transferring students to the next level based on progress, and promptly resolving conflicts in the schedule. As a result, the school will have a transparent, controlled, and predictable management process without data loss or manual reconciliation.
 
 # Use Cases
-## Scheduling a Lesson with Teacher Availability Check
+## UC 1: Scheduling a Lesson with Teacher Availability Check
 
-[FR-1. Enter a scheduling schedule based on a table filtered by teachers, instruments (piano, guitar, vocals), and time slots.](url)
+* [FR-1. Enter a scheduling schedule based on a table filtered by teachers, instruments (piano, guitar, vocals), and time slots.](url)
 
-[FR-2. Checks the teacher's availability when saving a new lesson (preventing conflicts in the teacher's schedule).](url)
+* [FR-2. Checks the teacher's availability when saving a new lesson (preventing conflicts in the teacher's schedule).](url)
 
-[FR-3. Select the "Classroom" object and link it directly to the scheduling calendar grid.](url)
+* [FR-3. Select the "Classroom" object and link it directly to the scheduling calendar grid.](url)
 
+* [NFR-1. Security & Access Control:** Restrict user roles: Administrator (full access), Teacher (view schedule/rooms, input assigned student progress), Student/Parent (read-only view of their own schedule and payment status)](url)
 
-## Payment Verification Prior to Updating Student Status
+What is the purpose of this? To prevent the teacher from accidentally changing the schedule, and to prevent the administrator from making adjustments without knowing the student's level.
 
-[FR-5. Report for registering student payments with specific fields for dates, amounts, and the month covered.](url)
+## UC 2: Payment Verification Prior to Updating Student Status
 
-[FR-6. Student Status Report: The "Current" badge will be issued only if there is a confirmed payment for the current month.](url)
+* [FR-5. Report for registering student payments with specific fields for dates, amounts, and the month covered.](url)
 
-## Booking a Lesson Room
+* [FR-6. Student Status Report: The "Current" badge will be issued only if there is a confirmed payment for the current month.](url)
 
-[FR-4. Implement an automatic check to ensure that the number is unique for each time interval (preventing double booking of the number](url)
+## UC 3: Booking a Lesson Room
 
-## Moving a Student to the Next Course Level
+* [FR-4. Implement an automatic check to ensure that the number is unique for each time interval (preventing double booking of the number](url)
 
-[FR-7. A report on the student's level of education (elementary, intermediate, and advanced)](url)
+## UC 4: Moving a Student to the Next Course Level
 
-[FR-8.Student status change that allows instructors to evaluate students' progress using specific skill checklists (such as "basic chords" and "gammas")](url)
+* [FR-7. A report on the student's level of education (elementary, intermediate, and advanced)](url)
 
-## Evening Schedule Audit
+* [FR-8.Student status change that allows instructors to evaluate students' progress using specific skill checklists (such as "basic chords" and "gammas")](url)
 
-[FR-9. Checking the schedule for double entries](url)
+## UC 5: Evening Schedule Audit
 
-[FR-10 Schedule change Cancellation/postponement](url)
+* [FR-9. Checking the schedule for double entries](url)
+
+* [FR-10 Schedule change Cancellation/postponement](url)
+
+# Contrains
+
+The UI will be console-based. It required to use dotnet version 10.
