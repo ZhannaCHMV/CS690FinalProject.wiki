@@ -23,3 +23,10 @@ Before closing, Grace reviews the schedule for tomorrow. Some students need make
 # Business Requirement
 It's a simple program that provides centralized management of teachers' schedules, room occupancy, payment records, and student levels. This will solve the following problems: eliminating double bookings, clearly recording payments before confirming classes, objectively transferring students to the next level based on progress, and promptly resolving conflicts in the schedule. As a result, the school will have a transparent, controlled, and predictable management process without data loss or manual reconciliation.
 
+# Use Cases
+## Scheduling a Lesson with Teacher Availability Check
+[FR-1. Develop a calendar/scheduling module based on a grid filtered by teachers, instruments (piano, guitar, voice), and timeslots.](url)
+## Payment Verification Prior to Updating Student Status
+## Booking a Lesson Room
+## Moving a Student to the Next Course Level
+## Evening Schedule Audit
