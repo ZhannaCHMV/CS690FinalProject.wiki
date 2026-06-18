@@ -25,8 +25,21 @@ It's a simple program that provides centralized management of teachers' schedule
 
 # Use Cases
 ## Scheduling a Lesson with Teacher Availability Check
-[FR-1. Develop a calendar/scheduling module based on a grid filtered by teachers, instruments (piano, guitar, voice), and timeslots.](url)
+[FR-1. Enter a scheduling schedule based on a table filtered by teachers, instruments (piano, guitar, vocals), and time slots.](url)
+[FR-2. Checks the teacher's availability when saving a new lesson (preventing conflicts in the teacher's schedule).](url)
+[FR-3. Select the "Classroom" object and link it directly to the scheduling calendar grid.](url)
+
 ## Payment Verification Prior to Updating Student Status
+[FR-5. Report for registering student payments with specific fields for dates, amounts, and the month covered.](url)
+[FR-6. Student Status Report: The "Current" badge will be issued only if there is a confirmed payment for the current month.](url)
+
 ## Booking a Lesson Room
+[FR-4. Implement an automatic check to ensure that the number is unique for each time interval (preventing double booking of the number](url)
+
 ## Moving a Student to the Next Course Level
+[FR-7. A report on the student's level of education (elementary, intermediate, and advanced)](url)
+[FR-8.Student status change that allows instructors to evaluate students' progress using specific skill checklists (such as "basic chords" and "gammas")(url)
+
 ## Evening Schedule Audit
+[FR-9. Checking the schedule for double entries](url)
+[FR-10 Schedule change Cancellation/postponement](url)
