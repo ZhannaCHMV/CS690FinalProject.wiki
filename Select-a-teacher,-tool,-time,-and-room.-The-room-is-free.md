@@ -1,1 +1,0 @@
-Select a teacher, tool, time, and room. The room is free
