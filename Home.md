@@ -21,42 +21,40 @@ Evening
 Before closing, Grace reviews the schedule for tomorrow. Some students need makeup lessons, one teacher has a conflict, and one room is double-booked. “We need one simple way to manage teachers, rooms, payments, levels, and lesson schedules,” she thinks.
 
 # Business Requirement
-It's a simple program that provides centralized management of teachers' schedules, room occupancy, payment records, and student levels. This will solve the following problems: eliminating double bookings, clearly recording payments before confirming classes, objectively transferring students to the next level based on progress, and promptly resolving conflicts in the schedule. As a result, the school will have a transparent, controlled, and predictable management process without data loss or manual reconciliation.
+Development of a system to manage educational processes, including scheduling for instructors and rooms, payment tracking, and monitoring student academic progress. This is intended to enhance the efficiency of managing all the school's internal business processes.
 
 # Use Cases
 ## UC 1: Making a lesson schedule
 
-* [FR-1.1 The system shall allow scheduling a lesson for a specific subject at a specific date and time. The system must restrict time selection, making only the time available where both the selected instructor and the selected room are free.]()
+* [FR-1.1 The system shall allow scheduling a lesson for a specific subject at a specific date and time. The system must restrict time selection, making only the time available where both the selected instructor and the selected room are free.](https://github.com/ZhannaCHMV/CS690FinalProject/issues/15)
 
-* [FR-1.2. Generating a report on the lesson schedule for a specific day]()
+* [FR-1.2. Generating a report on the lesson schedule for a specific day](https://github.com/ZhannaCHMV/CS690FinalProject/issues/16)
 
-* [FR-3. Select the "Classroom" object and link it directly to the scheduling calendar grid.](https://github.com/ZhannaCHMV/CS690FinalProject/issues/5)
-
-* [NFR 1.1 The system must save any changes to an external file in real time every time after they are entered.]( )
+* [NFR 1.1 The system must save any changes to an external file in real time every time after they are entered.]( https://github.com/ZhannaCHMV/CS690FinalProject/issues/17)
 
 Why: Forced or accidental closure of the program should not result in the loss of already entered data.
 
 ## UC 2: Accounting for student payments
 
-* [FR 2.1. Entering a record about a student's payment for a specific month of tuition.](https://)
+* [FR 2.1. Entering a record about a student's payment for a specific month of tuition.](https://github.com/ZhannaCHMV/CS690FinalProject/issues/18)
 
-* [FR 2.2. Generate a report on a student displaying their current status: if payment for the current month has been made, the status is "Current"; otherwise, it is "Unpaid..](https://github.com/ZhannaCHMV/CS690FinalProject/issues/8)
+* [FR 2.2. Generate a report on a student displaying their current status: if payment for the current month has been made, the status is "Current"; otherwise, it is "Unpaid.](https://github.com/ZhannaCHMV/CS690FinalProject/issues/19)
 
 ## UC 3: Tracking the successful completion of a training level and the transition to the next level.
 
-* [FR 3.1. Entering a record about the student's successful completion of the current level of study.]()
-* [FR 3.2. Transfer of a student to the next level of study. The system permits this only if there is a record indicating the successful completion of the current level.] ()
+* [FR 3.1. Entering a record about the student's successful completion of the current level of study.](https://github.com/ZhannaCHMV/CS690FinalProject/issues/20)
+* [FR 3.2. Transfer of a student to the next level of study. The system permits this only if there is a record indicating the successful completion of the current level.] (https://github.com/ZhannaCHMV/CS690FinalProject/issues/21)
 ## UC 4. Management the need for makeup lessons
 
-* [FR 4.1. Registering a student's need for makeup lessons](https:)
+* [FR 4.1. Registering a student's need for makeup lessons](https://github.com/ZhannaCHMV/CS690FinalProject/issues/22)
 
-* [FR 4.2. Generating a report on students who need makeup lessons.]()
+* [FR 4.2. Generating a report on students who need makeup lessons.](https://github.com/ZhannaCHMV/CS690FinalProject/issues/23)
 
 ## UC 5. Management for changes in the lesson schedule
 
-* [FR 5.1. Rescheduling the lesson to a different date and time (subject to mandatory verification of teacher and room availability in accordance with rule FR 1.1).]()
+* [FR 5.1. Rescheduling the lesson to a different date and time (subject to mandatory verification of teacher and room availability in accordance with rule FR 1.1).](https://github.com/ZhannaCHMV/CS690FinalProject/issues/24)
 
-* [FR 5.2. Canceling a lesson and removing it from the current daily schedule.]()
+* [FR 5.2. Canceling a lesson and removing it from the current daily schedule.](https://github.com/ZhannaCHMV/CS690FinalProject/issues/25)
 
 # Contrains
 
