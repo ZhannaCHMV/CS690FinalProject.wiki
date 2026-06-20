@@ -60,3 +60,34 @@ Why: Forced or accidental closure of the program should not result in the loss o
 # Contrains
 
 The UI will be console-based. It required to use dotnet version 10.
+
+# [Prototype!](<img width="1996" height="1303" alt="image" src="https://github.com/user-attachments/assets/89f53fc8-4612-4fd9-92ec-5742ae0efa69" />)
+
+# Prioritization
+
+## Hight priority
+### Requirements Included:
+UC 1. Making a lesson schedule(FR1.1.,FR1.2.)
+UC 2. Accounting for student payments (FR2.1.,FR2.2.)
+NFR 1.1 The system must save any changes to an external file in real time every time after they are entered.
+### Reasoning:
+FR 1.1 This requirement serves as the system's primary algorithmic guardrail. Restricting time selection based on the simultaneous availability of rooms and teachers structurally eliminates scheduling conflicts before they enter the system. Without this validation, the system fails to solve the core business problem of double-booking resources.
+FR 1.2 Immediate operational visibility is required for daily business execution. This report transforms database records into an actionable administrative agenda for the current day's logistics.
+UC 2. FR 2.1:Financial accountability requires an immutable record of historical and cash-inflow transactions. Capturing the date, amount, and targeted month prevents disputes and ensures accurate ledger data.
+FR 2.2: Manual auditing of payment records causes operational delays. Automating the switch between "Current" and "Unpaid" based on the active calendar month systematically highlights accounts receivable and protects cash flow without administrative overhead.
+System Architecture
+Because FR 1.1 and FR 2.1 handle high-frequency operational and financial inputs, data loss during ungraceful system termination would cause severe operational desynchronization. Real-time background persistence guarantees transactional safety.
+
+## Medium-priority
+### Requirements Included:
+UC 5. Management for changes in the lesson schedule(FR5.1., FR5.2.)
+UC 4. Management the need for makeup lessons(fr 4.1., 4.2.)
+### Reasoning:
+Daily operations are volatile due to sudden teacher or student availability shifts. While critical for long-term scalability, this is a medium-priority because administrators can technically execute a workaround by manually purging an appointment and creating a new one via UC 1.0 capabilities until an integrated reschedule function is built.
+FR 5.2: When a session is voided, the underlying physical space and instructor hours must be immediately reclaimed. This optimization ensures initialized resources are made available back to the core scheduling pool (FR 1.1).
+UC 4. FR 4.1: Canceled sessions create business liabilities (owed hours). Isolating and flagging a student's specific need for a compensatory lesson ensures the institution fulfills its contractual obligations without losing track of unserved students.
+FR 4.2: This requirement prevents administrative oversights by grouping outstanding instructional liabilities into a single operational queue, allowing for structured resolution during scheduling windows.
+## Low-priority
+### Requirements Included:
+UC 3, FR 3.1:Digitizing teacher evaluations establishes a formal educational history for each client. However, this is non-urgent for daily business survival, as progress records can be verified through manual paper files or verbal check-ins during early system rollouts.
+FR 3.2:This requirement acts as an internal quality filter, preventing premature student advancement to higher-tier curriculum modules. While it ensures institutional standards and curriculum integrity, it functions as a business optimization rule; premature enrollment does not break system logistics or disrupt cash flow, making it safe to defer to later development phases.
