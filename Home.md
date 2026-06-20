@@ -24,39 +24,39 @@ Before closing, Grace reviews the schedule for tomorrow. Some students need make
 It's a simple program that provides centralized management of teachers' schedules, room occupancy, payment records, and student levels. This will solve the following problems: eliminating double bookings, clearly recording payments before confirming classes, objectively transferring students to the next level based on progress, and promptly resolving conflicts in the schedule. As a result, the school will have a transparent, controlled, and predictable management process without data loss or manual reconciliation.
 
 # Use Cases
-## UC 1: Scheduling a Lesson with Teacher Availability Check
+## UC 1: Making a lesson schedule
 
-* [FR-1. Enter a scheduling schedule based on a table filtered by teachers, instruments (piano, guitar, vocals), and time slots.](https://github.com/ZhannaCHMV/CS690FinalProject/issues/3)
+* [FR-1.1 The system shall allow scheduling a lesson for a specific subject at a specific date and time. The system must restrict time selection, making only the time available where both the selected instructor and the selected room are free.]()
 
-* [FR-2. Checks the teacher's availability when saving a new lesson (preventing conflicts in the teacher's schedule).](https://github.com/ZhannaCHMV/CS690FinalProject/issues/4)
+* [FR-1.2. Generating a report on the lesson schedule for a specific day]()
 
 * [FR-3. Select the "Classroom" object and link it directly to the scheduling calendar grid.](https://github.com/ZhannaCHMV/CS690FinalProject/issues/5)
 
-* [NFR-1. Security & Access Control:** Restrict user roles: Administrator (full access), Teacher (view schedule/rooms, input assigned student progress), Student/Parent (read-only view of their own schedule and payment status)](https://github.com/ZhannaCHMV/CS690FinalProject/issues/14)
+* [NFR 1.1 The system must save any changes to an external file in real time every time after they are entered.]( )
 
-What is the purpose of this? To prevent the teacher from accidentally changing the schedule, and to prevent the administrator from making adjustments without knowing the student's level.
+Why: Forced or accidental closure of the program should not result in the loss of already entered data.
 
-## UC 2: Payment Verification Prior to Updating Student Status
+## UC 2: Accounting for student payments
 
-* [FR-5. Report for registering student payments with specific fields for dates, amounts, and the month covered.](https://github.com/ZhannaCHMV/CS690FinalProject/issues/7)
+* [FR 2.1. Entering a record about a student's payment for a specific month of tuition.](https://)
 
-* [FR-6. Student Status Report: The "Current" badge will be issued only if there is a confirmed payment for the current month.](https://github.com/ZhannaCHMV/CS690FinalProject/issues/8)
+* [FR 2.2. Generate a report on a student displaying their current status: if payment for the current month has been made, the status is "Current"; otherwise, it is "Unpaid..](https://github.com/ZhannaCHMV/CS690FinalProject/issues/8)
 
-## UC 3: Booking a Lesson Room
+## UC 3: Tracking the successful completion of a training level and the transition to the next level.
 
-* [FR-4. Implement an automatic check to ensure that the number is unique for each time interval (preventing double booking of the number](https://github.com/ZhannaCHMV/CS690FinalProject/issues/6)
+* [FR 3.1. Entering a record about the student's successful completion of the current level of study.]()
+* [FR 3.2. Transfer of a student to the next level of study. The system permits this only if there is a record indicating the successful completion of the current level.] ()
+## UC 4. Management the need for makeup lessons
 
-## UC 4: Moving a Student to the Next Course Level
+* [FR 4.1. Registering a student's need for makeup lessons](https:)
 
-* [FR-7. A report on the student's level of education (elementary, intermediate, and advanced)](https://github.com/ZhannaCHMV/CS690FinalProject/issues/9)
+* [FR 4.2. Generating a report on students who need makeup lessons.]()
 
-* [FR-8.Student status change that allows instructors to evaluate students' progress using specific skill checklists (such as "basic chords" and "gammas")](https://github.com/ZhannaCHMV/CS690FinalProject/issues/10)
+## UC 5. Management for changes in the lesson schedule
 
-## UC 5: Evening Schedule Audit
+* [FR 5.1. Rescheduling the lesson to a different date and time (subject to mandatory verification of teacher and room availability in accordance with rule FR 1.1).]()
 
-* [FR-9. Checking the schedule for double entries](https://github.com/ZhannaCHMV/CS690FinalProject/issues/11)
-
-* [FR-10 Schedule change Cancellation/postponement](https://github.com/ZhannaCHMV/CS690FinalProject/issues/12)
+* [FR 5.2. Canceling a lesson and removing it from the current daily schedule.]()
 
 # Contrains
 
