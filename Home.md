@@ -43,7 +43,8 @@ Why: Forced or accidental closure of the program should not result in the loss o
 ## UC 3: Tracking the successful completion of a training level and the transition to the next level.
 
 * [FR 3.1. Entering a record about the student's successful completion of the current level of study.](https://github.com/ZhannaCHMV/CS690FinalProject/issues/20)
-* [FR 3.2. Transfer of a student to the next level of study. The system permits this only if there is a record indicating the successful completion of the current level.] (https://github.com/ZhannaCHMV/CS690FinalProject/issues/21)
+* [FR 3.2. Transfer of a student to the next level of study. The system permits this only if there is a record indicating the successful completion of the current level.](https://github.com/ZhannaCHMV/CS690FinalProject/issues/21)
+
 ## UC 4. Management the need for makeup lessons
 
 * [FR 4.1. Registering a student's need for makeup lessons](https://github.com/ZhannaCHMV/CS690FinalProject/issues/22)
