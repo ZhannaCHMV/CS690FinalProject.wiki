@@ -61,7 +61,7 @@ Why: Forced or accidental closure of the program should not result in the loss o
 
 The UI will be console-based. It required to use dotnet version 10.
 
-# [Prototype!](<img width="1996" height="1303" alt="image" src="https://github.com/user-attachments/assets/89f53fc8-4612-4fd9-92ec-5742ae0efa69" />)
+# [Prototype]![alt](<img width="1996" height="1303" alt="8 1" src="https://github.com/user-attachments/assets/b94ab644-e943-4870-b9ee-15ab87745a30" />)
 
 # Prioritization
 
