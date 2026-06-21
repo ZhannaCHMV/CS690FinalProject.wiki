@@ -61,7 +61,7 @@ Why: Forced or accidental closure of the program should not result in the loss o
 
 The UI will be console-based. It required to use dotnet version 10.
 
-# [Prototype](https://github.com/ZhannaCHMV/CS690FinalProject.wiki.git)
+# [Prototype](https://github.com/ZhannaCHMV/CS690FinalProject/wiki/Prototype)
 
 # Prioritization
 
