@@ -77,7 +77,6 @@ FR 1.1 This requirement serves as the system's primary algorithmic guardrail. Re
 FR 1.2 Immediate operational visibility is required for daily business execution. This report transforms database records into an actionable administrative agenda for the current day's logistics.
 UC 2. FR 2.1:Financial accountability requires an immutable record of historical and cash-inflow transactions. Capturing the date, amount, and targeted month prevents disputes and ensures accurate ledger data.
 FR 2.2: Manual auditing of payment records causes operational delays. Automating the switch between "Current" and "Unpaid" based on the active calendar month systematically highlights accounts receivable and protects cash flow without administrative overhead.
-System Architecture
 Because FR 1.1 and FR 2.1 handle high-frequency operational and financial inputs, data loss during ungraceful system termination would cause severe operational desynchronization. Real-time background persistence guarantees transactional safety.
 
 ## Medium-priority
