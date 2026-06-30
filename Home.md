@@ -93,3 +93,4 @@ FR 4.2: This requirement prevents administrative oversights by grouping outstand
 UC 3, FR 3.1:Digitizing teacher evaluations establishes a formal educational history for each client. However, this is non-urgent for daily business survival, as progress records can be verified through manual paper files or verbal check-ins during early system rollouts.
 FR 3.2:This requirement acts as an internal quality filter, preventing premature student advancement to higher-tier curriculum modules. While it ensures institutional standards and curriculum integrity, it functions as a business optimization rule; premature enrollment does not break system logistics or disrupt cash flow, making it safe to defer to later development phases.
 # [Domain model](https://github.com/ZhannaCHMV/CS690FinalProject/wiki/Domain-model)
+# [Activity diagrams](https://github.com/ZhannaCHMV/CS690FinalProject/wiki/Activity-diagrams)
