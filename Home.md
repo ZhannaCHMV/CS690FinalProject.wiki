@@ -95,3 +95,4 @@ FR 3.2:This requirement acts as an internal quality filter, preventing premature
 # [Domain model](https://github.com/ZhannaCHMV/CS690FinalProject/wiki/Domain-model)
 # [Activity diagrams](https://github.com/ZhannaCHMV/CS690FinalProject/wiki/Activity-diagrams)
 # [UI Design](https://github.com/ZhannaCHMV/CS690FinalProject/wiki/UI-Design)
+# [Architecture](https://github.com/ZhannaCHMV/CS690FinalProject/wiki/Architecture)
