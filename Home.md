@@ -94,3 +94,4 @@ UC 3, FR 3.1:Digitizing teacher evaluations establishes a formal educational his
 FR 3.2:This requirement acts as an internal quality filter, preventing premature student advancement to higher-tier curriculum modules. While it ensures institutional standards and curriculum integrity, it functions as a business optimization rule; premature enrollment does not break system logistics or disrupt cash flow, making it safe to defer to later development phases.
 # [Domain model](https://github.com/ZhannaCHMV/CS690FinalProject/wiki/Domain-model)
 # [Activity diagrams](https://github.com/ZhannaCHMV/CS690FinalProject/wiki/Activity-diagrams)
+# [UI Design](https://github.com/ZhannaCHMV/CS690FinalProject/wiki/UI-Design)
