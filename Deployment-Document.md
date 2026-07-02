@@ -1,7 +1,7 @@
 This document is for a semi-technical person to run and maintain the application.
 
 # Download the executable
-* Go to the latest release:(https://github.com/ZhannaCHMV/CS690FinalProject)
+* Go to the latest release:(https://github.com/ZhannaCHMV/CS690FinalProject/releases)
 * Download the executable called MusicSchool.zip
 * Unzip it in your local
 # Running the application
