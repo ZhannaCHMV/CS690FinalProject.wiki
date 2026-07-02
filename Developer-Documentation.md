@@ -27,6 +27,6 @@ The repository is protected so you can not directly commit to the main branch. P
 # Making a release
 * Inside the solution directory
 > dotnet publish
-Copy/paste students.txt, teachers.txt, rooms.txt, lessons.txt, subjects.txt, payments.txt fils to the publish folder noted in the output of the command
-zip -r MusicSchool.zip * to create the zip file of the executables
-Create a new release in GitHub with the appropriate version number and notes
+ > Copy/paste students.txt, teachers.txt, rooms.txt, lessons.txt, subjects.txt, payments.txt fils to the publish folder noted in the output of the command
+>  zip -r MusicSchool.zip * to create the zip file of the executables
+* Create a new release in GitHub with the appropriate version number and notes
