@@ -8,7 +8,7 @@ This document is about how to replicate the development environment for this pro
 git clone https://github.com/ZhannaCHMV/CS690FinalProject
 # Testing
 * CD into the solution folder
-> cd MusicSchool
+### * cd MusicSchool
 * Run the test command
 * dotnet test     If you can see the tests passing, you successfully have the development environment.
 # Running
