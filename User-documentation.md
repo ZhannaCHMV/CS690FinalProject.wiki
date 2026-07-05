@@ -1,7 +1,7 @@
 This document is to show how to run and use a running application.
 
 # Run the application
-* You can follow the steps in the [Deployment document](https://github.com/ZhannaCHMV/CS690FinalProject/wiki/Deployment-Document) to run it in your local.
+* You can follow the steps in the [Deployment document](https://github.com/ZhannaCHMV/CS690FinalProject/wiki/Deployment-Document) to run it in your local.https://github.com/ZhannaCHMV/CS690FinalProject/wiki/_new
 
 # Usage
 ## 1.1. In front of you is the user menu. At this stage you need select "Scheduling a lesson"
@@ -27,8 +27,8 @@ This document is to show how to run and use a running application.
 * If you select add a new student you  after entering name ,will see the following
 
 <img width="555" height="421" alt="6" src="https://github.com/user-attachments/assets/feb87483-41cd-4202-a464-db39aa1fa9c7" />
-*
- If the student you selected already has a lesson at this time, you see message:
+
+*If the student you selected already has a lesson at this time, you see message:
 
 <img width="1137" height="270" alt="Sch esli urok uze ect" src="https://github.com/user-attachments/assets/3bf2df35-26e4-44d4-b371-5d503bbb9dcf" />
 
@@ -75,6 +75,47 @@ This document is to show how to run and use a running application.
 * Next you can save or exit without saving
 
 <img width="601" height="360" alt="Save new st and lesson" src="https://github.com/user-attachments/assets/ded0d3a1-23ed-41a0-b8a6-3e69d2283aef" />
+
+## 2.2.At this stage you need select "Report on student status"
+
+<img width="540" height="266" alt="R1" src="https://github.com/user-attachments/assets/a09d99bd-7740-4c03-a343-8dba18f4dda9" />
+
+* Choose a student or add new student
+
+<img width="594" height="277" alt="R2" src="https://github.com/user-attachments/assets/eef15c7c-bd55-408d-a3a6-6011d487550c" />
+
+* Next enter year
+
+<img width="633" height="161" alt="R3 year" src="https://github.com/user-attachments/assets/f5c3c70d-d8de-487c-9728-66fd39971242" />
+
+* If you enter am incorrect year, you will see message:
+
+<img width="698" height="187" alt="R4 nevern year" src="https://github.com/user-attachments/assets/fd3e1fbf-765c-4ae0-893d-07070eff6436" />
+
+* Enter the correct year, next enter month
+
+<img width="499" height="145" alt="R5 enter month" src="https://github.com/user-attachments/assets/712f3f2a-4675-413b-b029-8647a97dc4ff" />
+
+* If you enter am incorrect month, you will see message:
+
+<img width="554" height="364" alt="S5 nevern month" src="https://github.com/user-attachments/assets/cfa366c6-2f88-450b-bb97-f5605ba9e369" />
+
+* Enter month
+
+<img width="499" height="145" alt="R5 enter month" src="https://github.com/user-attachments/assets/8786dcc9-b59f-48d1-b569-a000911a37bd" />
+
+* You can see student status and back to main menu
+
+<img width="805" height="195" alt="R 7" src="https://github.com/user-attachments/assets/9e32e829-f126-4b6c-90c0-6740590205e5" />
+
+
+
+
+
+
+
+
+
 
 
 
