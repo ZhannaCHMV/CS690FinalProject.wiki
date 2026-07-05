@@ -4,7 +4,9 @@ This document is to show how to run and use a running application.
 * You can follow the steps in the [Deployment document](https://github.com/ZhannaCHMV/CS690FinalProject/wiki/Deployment-Document) to run it in your local.https://github.com/ZhannaCHMV/CS690FinalProject/wiki/_new
 
 # Usage
-## 1.1. In front of you is the user menu. At this stage you need select "Scheduling a lesson"
+## 1.1. Scheduling lesson
+
+In front of you is the user menu. At this stage you need select "Scheduling a lesson"
 
 <img width="437" height="210" alt="1" src="https://github.com/user-attachments/assets/fc70184a-e93c-4d80-b963-9b593b1baf02" />
 
