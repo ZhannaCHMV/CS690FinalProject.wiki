@@ -30,11 +30,15 @@ This document is to show how to run and use a running application.
 
 *If the student you selected already has a lesson at this time, you see message:
 
+
 <img width="1137" height="270" alt="Sch esli urok uze ect" src="https://github.com/user-attachments/assets/3bf2df35-26e4-44d4-b371-5d503bbb9dcf" />
+
 
 ## 1.2 At this stage you need select "Daily schedule report" 
 
+
 <img width="481" height="267" alt="D1" src="https://github.com/user-attachments/assets/0b7573dc-c880-4586-8477-c95e77b4a14f" />
+
 
 * Enter date (yyyy-mm-dd) 2026-06-20
 
@@ -48,9 +52,11 @@ This document is to show how to run and use a running application.
 
 <img width="798" height="402" alt="{0AB69E66-5724-4EDD-83A5-DBD554BF2150}" src="https://github.com/user-attachments/assets/8c79020c-d2e6-4c1e-abf9-0398247c9fdb" />
 
+
 ## 2.1.At this stage you need select "Student's payment"
 
 <img width="451" height="272" alt="s1" src="https://github.com/user-attachments/assets/398bd22b-7894-4192-9300-7737a7908a4f" />
+
 
 * Choose are student or a new student
 
@@ -76,13 +82,16 @@ This document is to show how to run and use a running application.
 
 <img width="601" height="360" alt="Save new st and lesson" src="https://github.com/user-attachments/assets/ded0d3a1-23ed-41a0-b8a6-3e69d2283aef" />
 
-## 2.2.At this stage you need select "Report on student status"
+
+## 2.2 At this stage you need select "Report on student status"
 
 <img width="540" height="266" alt="R1" src="https://github.com/user-attachments/assets/a09d99bd-7740-4c03-a343-8dba18f4dda9" />
+
 
 * Choose a student or add new student
 
 <img width="594" height="277" alt="R2" src="https://github.com/user-attachments/assets/eef15c7c-bd55-408d-a3a6-6011d487550c" />
+
 
 * Next enter year
 
@@ -104,9 +113,20 @@ This document is to show how to run and use a running application.
 
 <img width="499" height="145" alt="R5 enter month" src="https://github.com/user-attachments/assets/8786dcc9-b59f-48d1-b569-a000911a37bd" />
 
+* If the student has paid for this period, you will see the student status "Current"
+
+<img width="822" height="339" alt="{AF564239-F14A-4113-996E-41927EC3FCBA}" src="https://github.com/user-attachments/assets/547a7c92-1669-4f7b-851b-0431dfe6f199" />
+
+* If the student has  not paid for this period, you will see the student status "Unpaid"
+
+<img width="845" height="326" alt="11111" src="https://github.com/user-attachments/assets/7bfeb12e-454f-43cd-98f3-a254a67c8ea2" />
+
+
 * You can see student status and back to main menu
 
-<img width="805" height="195" alt="R 7" src="https://github.com/user-attachments/assets/9e32e829-f126-4b6c-90c0-6740590205e5" />
+<img width="845" height="326" alt="11111" src="https://github.com/user-attachments/assets/e4299cdd-51d5-4ee6-849f-8ab1f92fb93a" />
+
+
 
 
 
