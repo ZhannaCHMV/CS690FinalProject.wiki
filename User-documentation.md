@@ -1,7 +1,7 @@
 This document is to show how to run and use a running application.
 
 # Run the application
-* You can follow the steps in the [Deployment document](https://github.com/ZhannaCHMV/CS690FinalProject/wiki/Deployment-Document) to run it in your local.https://github.com/ZhannaCHMV/CS690FinalProject/wiki/_new
+* You can follow the steps in the [Deployment document](https://github.com/ZhannaCHMV/CS690FinalProject/wiki/Deployment-Document) to run it in your local.
 
 # Usage
 ## 1.1. Scheduling lesson
@@ -36,7 +36,9 @@ In front of you is the user menu. At this stage you need select "Scheduling a le
 <img width="1137" height="270" alt="Sch esli urok uze ect" src="https://github.com/user-attachments/assets/3bf2df35-26e4-44d4-b371-5d503bbb9dcf" />
 
 
-## 1.2 At this stage you need select "Daily schedule report" 
+## 1.2. Daily schedule report
+
+At this stage you need select "Daily schedule report" 
 
 
 <img width="481" height="267" alt="D1" src="https://github.com/user-attachments/assets/0b7573dc-c880-4586-8477-c95e77b4a14f" />
@@ -55,7 +57,9 @@ In front of you is the user menu. At this stage you need select "Scheduling a le
 <img width="798" height="402" alt="{0AB69E66-5724-4EDD-83A5-DBD554BF2150}" src="https://github.com/user-attachments/assets/8c79020c-d2e6-4c1e-abf9-0398247c9fdb" />
 
 
-## 2.1.At this stage you need select "Student's payment"
+## 2.1. Student's payment
+
+At this stage you need select "Student's payment"
 
 <img width="451" height="272" alt="s1" src="https://github.com/user-attachments/assets/398bd22b-7894-4192-9300-7737a7908a4f" />
 
@@ -85,7 +89,9 @@ In front of you is the user menu. At this stage you need select "Scheduling a le
 <img width="601" height="360" alt="Save new st and lesson" src="https://github.com/user-attachments/assets/ded0d3a1-23ed-41a0-b8a6-3e69d2283aef" />
 
 
-## 2.2 At this stage you need select "Report on student status"
+## 2.2. Report on student status
+
+At this stage you need select "Report on student status"
 
 <img width="540" height="266" alt="R1" src="https://github.com/user-attachments/assets/a09d99bd-7740-4c03-a343-8dba18f4dda9" />
 
