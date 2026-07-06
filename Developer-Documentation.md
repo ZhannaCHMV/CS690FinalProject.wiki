@@ -27,7 +27,7 @@ The repository is protected so you can not directly commit to the main branch. P
 # Making a release
 * Inside the solution directory
     * `dotnet publish`
-    * Copy/paste to the publish folder noted in the output of the command
+    * Copy/paste next files to the publish folder noted in the output of the command
 * * * students.txt, 
 * * * teachers.txt, 
 * * * rooms.txt,
