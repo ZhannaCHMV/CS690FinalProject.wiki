@@ -37,5 +37,5 @@ The repository is protected so you can not directly commit to the main branch. P
 
 files to the publish folder noted in the output of the command
    `zip -r MusicSchool.zip`
-to create the zip file of the executables
+
 * Create a new release in GitHub with the appropriate version number and notes
