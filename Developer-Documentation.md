@@ -8,9 +8,9 @@ This document is about how to replicate the development environment for this pro
 git clone https://github.com/ZhannaCHMV/CS690FinalProject
 # Testing
 * CD into the solution folder
-   * cd MusicSchool
+   * `cd MusicSchool`
 * Run the test command
-* dotnet test     If you can see the tests passing, you successfully have the development environment.
+* `dotnet test `    If you can see the tests passing, you successfully have the development environment.
 # Running
    * Go inside the project directory
    * cd MusicSchool CD into solution
@@ -26,7 +26,7 @@ The repository is protected so you can not directly commit to the main branch. P
 * Create a pull request
 # Making a release
 * Inside the solution directory
- dotnet publish
+    * `dotnet publish`
     * Copy/paste 
 * * * students.txt, 
 * * * teachers.txt, 
@@ -35,5 +35,6 @@ The repository is protected so you can not directly commit to the main branch. P
 * * * subjects.txt,
 * * * payments.txt
 files to the publish folder noted in the output of the command
-    *** zip -r MusicSchool.zip * to create the zip file of the executables**
+   `zip -r MusicSchool.zip`
+to create the zip file of the executables
 * Create a new release in GitHub with the appropriate version number and notes
