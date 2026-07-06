@@ -15,7 +15,7 @@ git clone https://github.com/ZhannaCHMV/CS690FinalProject
    * Go inside the project directory
    * cd MusicSchool CD into solution
    * cd MusicSchool CD into project
-   * dotnet run
+   * `dotnet run`
 # Development
 The repository is protected so you can not directly commit to the main branch. Please follow the steps to contribute to the project:
 
