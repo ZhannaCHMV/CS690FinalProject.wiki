@@ -34,5 +34,5 @@ The repository is protected so you can not directly commit to the main branch. P
 * * * lessons.txt,
 * * * subjects.txt,
 * * * payments.txt
-* * zip -r MusicSchool.zip *`to create the zip file of the executable
+* * `zip -r MusicSchool.zip *`to create the zip file of the executable
 * * Create a new release in GitHub with the appropriate version number and notes
