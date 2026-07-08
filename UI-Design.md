@@ -28,7 +28,7 @@
 
 # UC 5
 ## FR 5.1
-<img alt="51" src="https://github.com/user-attachments/assets/0f86e986-18f8-4172-b6cb-9c6abed1d05f" />
+<img alt="52" src="https://github.com/user-attachments/assets/4169a2d0-56a6-4211-8d90-2ce9539db1b7" />
 
 ## FR 5.2
-<img alt="52" src="https://github.com/user-attachments/assets/4169a2d0-56a6-4211-8d90-2ce9539db1b7" />
+<img alt="51" src="https://github.com/user-attachments/assets/0f86e986-18f8-4172-b6cb-9c6abed1d05f" />
