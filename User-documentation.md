@@ -174,14 +174,17 @@ At this stage you need select "Report on student status"
  * Enter date (yyyy-mm-dd) 
 
 <img width="282" height="68" alt="R8" src="https://github.com/user-attachments/assets/bcd09493-a816-403e-a1f5-132dccc93689" />
+
  * If there are no lessons on this date, the program will prompt you to enter a new date.
 
 <img width="374" height="125" alt="Screenshot 2026-07-10 at 20 19 52" src="https://github.com/user-attachments/assets/16dc951d-0f5a-4777-b6be-3ce006b834b0" />
+
  * If you entered the date correctly and there is a lesson, the program will prompt you to choose lesson
 
 <img width="261" height="126" alt="r9" src="https://github.com/user-attachments/assets/02b5b1f8-b247-4bee-84ce-7cb884de17bc" />
 
  * At the next stage you can save or exit without saving.
+
 <img width="344" height="169" alt="R10" src="https://github.com/user-attachments/assets/f43e0965-279c-467f-8821-4db5ca7542fa" />
  
 # 4.2 Canceling and removing a lesson  
@@ -205,7 +208,7 @@ At this stage you need select "Report on student status"
  * You can see the selected lesson is removed from schedule
    For return to enter date 'Back to enter date'
 
-<img width="345" height="122" alt="15" src="https://github.com/user-attachments/assets/127a7d28-3be1-4a9b-bdaf-3f3eba831e9d" />
+<img src="https://github.com/user-attachments/assets/127a7d28-3be1-4a9b-bdaf-3f3eba831e9d" />
 
 
 
