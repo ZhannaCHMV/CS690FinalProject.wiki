@@ -134,6 +134,96 @@ At this stage you need select "Report on student status"
 
 <img width="845" height="326" alt="11111" src="https://github.com/user-attachments/assets/e4299cdd-51d5-4ee6-849f-8ab1f92fb93a" />
 
+# 3.1 Registering a need for makeup lessons 
+
+ * At this stage you need select "Registering a need for makeup lessons"
+
+<img width="337" height="161" alt="Reg1" src="https://github.com/user-attachments/assets/35577fb4-7487-4466-97ac-dd49a4db3c10" />
+
+ * Choose student 
+<img width="158" height="103" alt="reg2" src="https://github.com/user-attachments/assets/ddfbbbf2-2c57-46ec-86d6-c25cf3052436" />
+
+ * Next If the student already has additional lessons, you will see a message
+* * * For the student already there is a registered need for the makeup lesson
+* * * For return to main menu choose 'Back to main menu'
+
+<img width="548" height="120" alt="Reg3" src="https://github.com/user-attachments/assets/bb14f8be-0160-4bed-b0ae-c9b1a915a662" />
+
+* If a student is not registered for additional lessons, you will see the following
+
+<img width="397" height="100" alt="Screenshot 2026-07-10 at 20 09 27" src="https://github.com/user-attachments/assets/59b17425-5833-4e6d-b9f3-85d9c1e249a6" />
+
+# 3.2 Report on students who need makeup lessons 
+
+ * At this stage you need select "Report on students who need makeup lessons "
+
+<img width="332" height="161" alt="Report4" src="https://github.com/user-attachments/assets/d03190be-f2be-4a50-9cc5-97ad598c17e7" />
+
+ * You can see Report on students make up lesson
+
+<img width="375" height="113" alt="Report5" src="https://github.com/user-attachments/assets/1cddec84-26ac-494f-9bde-16962198e1f6" />
+
+# 4.1  Rescheduling the lesson    
+  * At this stage you need select "Rescheduling the lesson"
+<img width="348" height="164" alt="6Resched" src="https://github.com/user-attachments/assets/c676c7d7-a0ed-478a-9768-5b8138c79d6a" />
+
+ * Choose subject
+
+<img width="150" height="90" alt="R7" src="https://github.com/user-attachments/assets/73ca8caa-abba-4342-be43-f1624f955834" />
+
+ * Enter date (yyyy-mm-dd) 
+
+<img width="282" height="68" alt="R8" src="https://github.com/user-attachments/assets/bcd09493-a816-403e-a1f5-132dccc93689" />
+ * If there are no lessons on this date, the program will prompt you to enter a new date.
+
+<img width="374" height="125" alt="Screenshot 2026-07-10 at 20 19 52" src="https://github.com/user-attachments/assets/16dc951d-0f5a-4777-b6be-3ce006b834b0" />
+ * If you entered the date correctly and there is a lesson, the program will prompt you to choose lesson
+
+<img width="261" height="126" alt="r9" src="https://github.com/user-attachments/assets/02b5b1f8-b247-4bee-84ce-7cb884de17bc" />
+
+ * At the next stage you can save or exit without saving.
+<img width="344" height="169" alt="R10" src="https://github.com/user-attachments/assets/f43e0965-279c-467f-8821-4db5ca7542fa" />
+ 
+# 4.2 Canceling and removing a lesson  
+
+ * At this stage you need select "Canceling and removing a lesson"
+
+<img width="359" height="161" alt="11" src="https://github.com/user-attachments/assets/bcc4086c-035c-4eed-911f-7b944adc21e1" />
+ 
+ * Choose subject
+
+<img width="269" height="108" alt="121" src="https://github.com/user-attachments/assets/4dab1ea7-7d8b-4ed6-a0bc-9daa54c110d7" />
+
+ * Enter date (yyyy-mm-dd) 
+
+<img width="276" height="57" alt="13" src="https://github.com/user-attachments/assets/f2f7db03-3d8e-4c38-abc6-1a3a5aa6ae83" />
+
+ * Choose lesson
+
+<img width="268" height="110" alt="14" src="https://github.com/user-attachments/assets/458e17ed-daa2-459d-b111-fbfc4f24e8c2" />
+
+ * You can see the selected lesson is removed from schedule
+   For return to enter date 'Back to enter date'
+
+<img width="345" height="122" alt="15" src="https://github.com/user-attachments/assets/127a7d28-3be1-4a9b-bdaf-3f3eba831e9d" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
