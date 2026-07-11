@@ -210,6 +210,53 @@ At this stage you need select "Report on student status"
 
 <img src="https://github.com/user-attachments/assets/127a7d28-3be1-4a9b-bdaf-3f3eba831e9d" />
 
+# 5.1 Mark current level of study as completed 
+
+ * At this stage you need select "Mark current level of study as completed"
+
+<img src="https://github.com/user-attachments/assets/7d06aaa3-9c5b-4bf4-b4e6-e21122f2a4be" />
+ 
+ * Choose student
+
+<img src="https://github.com/user-attachments/assets/39c78c41-a591-4a84-ba47-043e76421b57" />
+
+ * You will see a message about the current level of education
+ "Current education level diploma. Current level is completed
+  For return to main menu choose 'Back to main menu'"
+
+<img src="https://github.com/user-attachments/assets/ff5c2dd2-97bf-44a2-b6f8-b43495b1bb55" />
+  
+# 5.2 Transfer a student to the next level of study
+
+ * At this stage you need select "Transfer a student to the next level of study"
+
+<img src="https://github.com/user-attachments/assets/783cae5b-15e3-445e-9d6a-9864c0d13a57" />
+
+ * Choose student
+
+<img src="https://github.com/user-attachments/assets/cbb3e4f2-3311-4e73-b9ff-fa4c145c4c2d" />
+
+ * You can see message
+
+<img src="https://github.com/user-attachments/assets/9bdd11a9-3507-4a41-9e1c-6f7a93189314" />
+
+# 5.3. Show a student's education level and a status of completion current level
+
+ * At this stage you need select "Show a student's education level and a status of completion current level
+
+<img src="https://github.com/user-attachments/assets/8f9a116f-004e-4de4-ad50-f5ce6abee935" />
+
+ * Choose student
+
+<img width="369" height="263" alt="3 2" src="https://github.com/user-attachments/assets/37b82fa4-2f32-4703-bb05-edef17a40319" />
+
+
+ * You can see current education level and status level
+
+
+<img src="https://github.com/user-attachments/assets/94201b10-c1ff-4715-bf02-b66c420c2d83" />
+
+
 
 
 
